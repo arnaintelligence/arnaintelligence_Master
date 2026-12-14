@@ -1,9 +1,6 @@
 import { Layout } from "@/components/layout/Layout";
-import { Card } from "@/components/ui/card";
-import { Separator } from "@/components/ui/separator";
 import { Compass, ShieldCheck, Rocket, Target } from "lucide-react";
 import { HumanAiIcon } from "@/components/icons/HumanAiIcon";
-import tbgLogo from "@/assets/tbg-logo.png";
 
 const principles = [
   {
@@ -38,15 +35,6 @@ const principles = [
     icon: Target,
     title: "High-Impact Thinking",
     description: "We focus on impact that truly matters and create solutions that generate lasting value.",
-  },
-];
-
-const partners = [
-  {
-    name: "The Bradbury Group (TBG)",
-    logo: tbgLogo,
-    description:
-      "Arna Intelligence partners with The Bradbury Group to support its mission of architecting the human experience around artificial intelligence. Our collaboration focuses on operational excellence and optimizing AI-driven systems that enable scalable, human-centered innovation.",
   },
 ];
 
@@ -134,61 +122,6 @@ export default function About() {
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Section Transition Divider */}
-      <div className="bg-background">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto">
-            <Separator className="bg-gradient-to-r from-transparent via-border to-transparent" />
-          </div>
-        </div>
-      </div>
-
-      {/* Enterprise Partnerships */}
-      <section className="py-20 lg:py-28 bg-muted/30">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Section Header */}
-          <div className="max-w-3xl mx-auto text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">Enterprise Partnerships</h2>
-            <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              We collaborate with forward-thinking organizations shaping the future of learning, artificial
-              intelligence, and operational excellence.
-            </p>
-          </div>
-
-          {/* Partner Spotlight */}
-          <div className="max-w-4xl mx-auto">
-            <h3 className="text-center text-sm font-semibold uppercase tracking-wider gradient-text-brand mb-8">
-              Partner Spotlight
-            </h3>
-
-            <div className="grid grid-cols-1 gap-6">
-              {partners.map((partner) => (
-                <Card key={partner.name} className="border-border shadow-md overflow-hidden">
-                  <div className="grid grid-cols-1 md:grid-cols-5 gap-0">
-                    {/* Left: Logo */}
-                    <div className="md:col-span-2 flex items-center justify-center p-8 bg-muted/20 border-b md:border-b-0 md:border-r border-border/50">
-                      <img
-                        src={partner.logo}
-                        alt={`${partner.name} logo`}
-                        className="w-full max-w-[200px] h-auto object-contain"
-                      />
-                    </div>
-
-                    {/* Right: Content */}
-                    <div className="md:col-span-3 p-8 flex flex-col justify-center">
-                      <h4 className="text-xl sm:text-2xl font-bold text-foreground mb-4">{partner.name}</h4>
-                      <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                        {partner.description}
-                      </p>
-                    </div>
-                  </div>
-                </Card>
-              ))}
-            </div>
           </div>
         </div>
       </section>
